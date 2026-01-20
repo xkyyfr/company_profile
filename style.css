@@ -1,0 +1,12 @@
+.jumbotron {
+  padding-top: 6rem;
+  background-color: rgb(6, 6, 6);
+  color: white;
+}
+
+#vehicles {
+  background-color: rgb(13, 13, 13);
+}
+section {
+  padding-top: 5rem;
+}
